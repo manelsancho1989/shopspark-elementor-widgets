@@ -1,0 +1,15 @@
+{
+  "name": "shopspark-custom-widgets",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "watch-autoload": "chokidar 'includes/**/*.php' -c 'composer dump-autoload'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "chokidar-cli": "^3.0.0"
+  }
+}
